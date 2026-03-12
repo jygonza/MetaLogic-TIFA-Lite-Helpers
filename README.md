@@ -141,17 +141,17 @@ The notebook also produces:
 * Bar plots by semantic dimension (4 bars)
 * Heatmaps (logical law × semantic dimension) of mean stability and mean faithfulness
 
-[category_faithfulness_bar.png](Plotted_Results/category_faithfulness_bar.png)
+[category_faithfulness_bar.png](plotted_graphs/category_faithfulness_bar.png)
 
-[category_stability_bar.png](Plotted_Results/category_stability_bar.png)
+[category_stability_bar.png](plotted_graphs/category_stability_bar.png)
 
-[logical_law_stability_bar.png](Plotted_Results/logical_law_stability_bar.png)
+[logical_law_stability_bar.png](plotted_graphs/logical_law_stability_bar.png)
 
-[semantic_dim_faithfulness_bar.png](Plotted_Results/semantic_dim_faithfulness_bar.png)
+[semantic_dim_faithfulness_bar.png](plotted_graphs/semantic_dim_faithfulness_bar.png)
 
-[heatmap_stability.png](Plotted_Results/heatmap_stability.png)
+[heatmap_stability.png](plotted_graphs/heatmap_stability.png)
 
-[heatmap_faithfulness.png](Plotted_Results/heatmap_faithfulness.png)
+[heatmap_faithfulness.png](plotted_graphs/heatmap_faithfulness.png)
 
 **Qualitative examples of the worst-performing categories** (A/B images + prompts)
-[Results Report PDF](Plotted_Results/MetaLogic_TIFA_Report.pdf)
+[Results Report PDF](./MetaLogic_TIFA_Report.pdf)
